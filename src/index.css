@@ -1,0 +1,106 @@
+/* --- إعدادات أساسية --- */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Tajawal', 'Cairo', sans-serif; /* خط عربي جميل */
+  background-color: #f0f0f0; /* رمادي فاتح */
+  color: #334155; /* نص أساسي */
+  direction: rtl; /* من اليمين لليسار */
+}
+
+/* --- الروابط --- */
+a {
+  text-decoration: none;
+  color: #1e40af; /* أزرق متوسط */
+}
+
+a:hover {
+  color: #3b82f6; /* أزرق فاتح */
+}
+
+/* --- أزرار عامة --- */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* --- الحقول --- */
+input, textarea, select {
+  font-family: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.5rem;
+  width: 100%;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 4px rgba(59, 130, 246, 0.3);
+}
+
+/* --- العناوين --- */
+h1, h2, h3 {
+  color: #1e40af; /* أزرق متوسط */
+  margin: 0;
+}
+
+/* --- الفقرات والنصوص --- */
+p, span, label {
+  color: #334155;
+}
+
+/* --- أقسام الصفحة --- */
+section {
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+}
+
+/* --- أصناف الشبكة --- */
+.grid-2x4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .grid-2x4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* --- أزرار التصفح التالي/السابق --- */
+.pagination button {
+  background-color: #e2e8f0; /* رمادي فاتح */
+  color: #1e40af; /* أزرق متوسط */
+}
+
+.pagination button:hover {
+  background-color: #c7d2fe; /* أزرق فاتح */
+}
+
+/* --- النجوم للتقييم --- */
+.star {
+  color: #facc15; /* أصفر نجوم */
+}
+
+/* --- معرض الصور والفيديوهات --- */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.gallery img, .gallery video {
+  width: calc(50% - 0.5rem);
+  border-radius: 12px;
+}

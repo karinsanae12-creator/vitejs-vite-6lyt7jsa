@@ -1,0 +1,118 @@
+/* خلفية شفافة */
+.chat-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* نافذة الدردشة */
+.chat-modal {
+  background: #fff;
+  border-radius: 20px;
+  width: 400px;
+  max-width: 95%;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header */
+.chat-header {
+  background: #6ca0dc;
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.chat-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.chat-subtitle {
+  font-size: 13px;
+  opacity: 0.9;
+}
+.chat-close {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Body */
+.chat-body {
+  flex: 1;
+  padding: 15px;
+  background: #f7f7f7;
+  overflow-y: auto;
+}
+.chat-empty {
+  text-align: center;
+  color: #888;
+  margin-top: 30px;
+}
+
+/* رسائل */
+.chat-msg {
+  max-width: 70%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+.chat-msg.sent {
+  background: #d1e9ff;
+  margin-left: auto;
+  text-align: right;
+}
+.chat-msg.recv {
+  background: #e6e6e6;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Footer */
+.chat-footer {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background: #fff;
+}
+.chat-footer input {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 10px 14px;
+  outline: none;
+  font-size: 14px;
+}
+.chat-send {
+  background: #6ca0dc;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.chat-send:hover {
+  background: #558bc7;
+}

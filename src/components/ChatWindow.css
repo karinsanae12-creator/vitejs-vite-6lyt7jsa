@@ -1,0 +1,95 @@
+.cw-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f7f7f7;
+  font-family: "Arial", sans-serif;
+}
+
+/* Header */
+.cw-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #6ca0dc;
+  color: white;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.cw-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.cw-subtitle {
+  font-size: 13px;
+  opacity: 0.9;
+}
+.cw-back {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Messages */
+.cw-body {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background: #f0f0f0;
+}
+.cw-empty {
+  text-align: center;
+  color: #888;
+  margin-top: 40px;
+}
+.cw-msg {
+  max-width: 70%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+.cw-msg.sent {
+  background: #d1e9ff;
+  margin-left: auto;
+  text-align: right;
+}
+.cw-msg.recv {
+  background: #e6e6e6;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* Footer */
+.cw-footer {
+  display: flex;
+  padding: 12px;
+  border-top: 1px solid #ddd;
+  background: white;
+}
+.cw-footer input {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 10px 14px;
+  font-size: 14px;
+  outline: none;
+}
+.cw-send {
+  background: #6ca0dc;
+  border: none;
+  color: white;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.cw-send:hover {
+  background: #558bc7;
+}

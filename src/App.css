@@ -1,0 +1,132 @@
+/* --- إعدادات عامة للتطبيق --- */
+.App {
+  min-height: 100vh;
+  background-color: #f0f0f0; /* رمادي فاتح */
+  font-family: 'Tajawal', 'Cairo', sans-serif; /* خط عربي جميل */
+  color: #334155;
+  direction: rtl; /* من اليمين لليسار */
+  padding: 0;
+  margin: 0;
+}
+
+/* --- Header --- */
+header {
+  background-color: #3b82f6; /* أزرق فاتح */
+  color: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0 0 12px 12px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+header button {
+  background-color: #ffffff;
+  color: #3b82f6;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+}
+
+header button:hover {
+  background-color: #e0f2fe;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #1e40af; /* أزرق متوسط */
+  color: #ffffff;
+  padding: 1rem 2rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* --- روابط Footer --- */
+footer a {
+  color: #f0f0f0;
+  margin: 0 0.5rem;
+}
+
+footer a:hover {
+  color: #c7d2fe;
+}
+
+/* --- أقسام التطبيق --- */
+section {
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* --- أزرار عامة --- */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* --- الحقول العامة --- */
+input, textarea, select {
+  font-family: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.5rem;
+  width: 100%;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 4px rgba(59, 130, 246, 0.3);
+}
+
+/* --- البطاقات --- */
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* --- شبكة الحرفيين 2x4 --- */
+.grid-2x4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .grid-2x4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* --- النجوم للتقييم --- */
+.star {
+  color: #facc15; /* أصفر نجوم */
+}
+
+/* --- معرض الصور والفيديوهات --- */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.gallery img, .gallery video {
+  width: calc(50% - 0.5rem);
+  border-radius: 12px;
+}
